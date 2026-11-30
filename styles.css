@@ -173,7 +173,7 @@ p {
 /* CTA Section */
 .cta-section {
     background: linear-gradient(135deg, var(--primary-color) 0%, #c9985f 100%);
-    padding: 3rem 0;
+    padding: 1.5rem 0;
     margin-top: 2rem;
 }
 
@@ -191,16 +191,17 @@ p {
 }
 
 .hours-card {
-    background: rgba(255, 255, 255, 0.95);
-    border-radius: 12px;
-    padding: 1.5rem;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: none;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .hours-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
 .hours-header {
@@ -217,13 +218,13 @@ p {
 .hours-header h4 {
     font-family: 'Lora', serif;
     font-size: 1.1rem;
-    color: var(--primary-color);
+    color: white;
     margin: 0;
     font-weight: 600;
 }
 
 .hours-content {
-    color: #333;
+    color: white;
 }
 
 .hours-content p {
@@ -245,14 +246,29 @@ p {
 }
 
 .cta-box h3 {
-    font-size: 2rem;
+    font-size: 1.9rem;
     margin-bottom: 1rem;
+}
+
+.cta-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.9rem;
+    color: white;
+    text-align: center;
+    margin-bottom: 2rem;
 }
 
 .cta-box p {
     font-size: 1.1rem;
     margin-bottom: 2rem;
     color: rgba(255, 255, 255, 0.95);
+}
+
+.booking-methods {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
 }
 
 .cta-button {
@@ -278,6 +294,17 @@ p {
 
 .cta-button:active {
     transform: translateY(0);
+}
+
+.cta-button-secondary {
+    background: white;
+    color: var(--primary-color);
+    border: none;
+}
+
+.cta-button-secondary:hover {
+    background: rgba(255, 255, 255, 0.9);
+    color: var(--dark-color);
 }
 
 /* Footer */
