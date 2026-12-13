@@ -1,6 +1,6 @@
 # Blow-Out Haarsalon
 
-Een responsieve, mobiel-vriendelijke statische website voor een haarsalon.
+Een responsieve, mobiel-vriendelijke statische website voor het haarsalon van Gertrude.
 
 ## 📋 Projectstructuur
 
@@ -23,22 +23,9 @@ blowout/
 
 ## 📸 Foto's
 
-1. Je hebt al `blowout-kerst.jpeg` toegevoegd - perfect! 
-2. Je kunt meer foto's toevoegen in de `images/` folder
+1. Je kunt meer foto's toevoegen in de `images/` folder
 3. Aanbevolen afmetingen: 800x600px of groter (2x voor retina displays)
 4. Bestandsformaten: JPG, PNG, of WebP
-
-## 🔗 Reserveringslink Instellen
-
-1. Open `index.html`
-2. Zoek deze regel: `<a href="https://your-reservation-app-url.com"`
-3. Vervang `https://your-reservation-app-url.com` met je echte reserveringssysteem
-4. Sla op en vernieuw
-
-Voorbeelden:
-- Calendly: `https://calendly.com/je-gebruikersnaam`
-- Acuity Scheduling: `https://je-business.acuityscheduling.com`
-- Eigen app: `https://je-reserveringsapp.com`
 
 ## 🎯 Aanpassingsgids
 
@@ -51,16 +38,6 @@ Bewerk de kleurvariabelen in `styles.css`:
     --light-color: #f9f9f9;        /* Achtergrondkleur */
 }
 ```
-
-### Tekstinhoud
-Bewerk `index.html` om aan te passen:
-- Zakaknaam (regel 15: "Haarsalon Blow-Out")
-- Tagline (regel 16)
-- Hoofd-title (regel 20)
-- Beschrijving (regel 21)
-- Functies (regels 22-26)
-- CTA sectie heading en tekst (regels 32-34)
-- Footer tekst (regel 55)
 
 ### Lettertype
 Om het lettertype te wijzigen, bewerk deze regel in `styles.css`:
@@ -112,13 +89,6 @@ Upload naar een webhostingprovider (GoDaddy, Bluehost, etc.)
 - Snelle afbeeldingsweergave met responsieve maten
 - Geoptimaliseerd voor Core Web Vitals
 
-## 🛠️ Volgende stappen
-
-1. **Update je reserveringslink**: Vervang de placeholder URL met je boekingssysteem
-2. **Pas kleuren/tekst aan**: Volg de aanpassingsgids hierboven
-3. **Test op mobiel**: Bekijk in browser mobiele weergave of echt apparaat
-4. **Deploy**: Kies hostingoptie en ga live!
-
 ## ❓ Veelgestelde vragen
 
 **V: Hoe test ik op mobiel?**
@@ -127,21 +97,5 @@ A: Open DevTools (F12) → Toggle Device Toolbar (Ctrl+Shift+M) → Selecteer mo
 **V: Kan ik meer secties toevoegen?**
 A: Ja! Kopieer de sectiestructuur en voeg meer inhoud toe. De CSS grid verwerkt responsiviteit automatisch.
 
-**V: Hoe voeg ik social media links toe?**
-A: Voeg links toe in de footer sectie in `index.html`
-
 **V: Kan ik een contactformulier toevoegen?**
 A: Ja, maar je hebt dan een backend-service nodig. Overweeg Formspree of Netlify Forms voor statische sites.
-
-## 📝 Licentie
-
-Voel je vrij om deze template voor je bedrijf te gebruiken en aan te passen.
-
----
-
-**Klaar om live te gaan? Laat het me weten als je hulp nodig hebt met:**
-- Afbeeldingsoptimalisatie
-- Implementatie setup
-- Aanvullende aanpassingen
-- Mobiel testen
-
